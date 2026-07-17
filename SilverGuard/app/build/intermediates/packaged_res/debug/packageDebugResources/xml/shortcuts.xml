@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <shortcut
+        android:shortcutId="shortcut_chat"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_send"
+        android:shortcutShortLabel="@string/shortcut_chat_short"
+        android:shortcutLongLabel="@string/shortcut_chat_long">
+
+        <intent
+            android:action="com.silverguard.app.ACTION_SHORTCUT_CHAT"
+            android:targetPackage="com.silverguard.app"
+            android:targetClass="com.silverguard.app.ui.MainActivity" />
+
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="shortcut_report"
+        android:enabled="true"
+        android:icon="@android:drawable/ic_menu_view"
+        android:shortcutShortLabel="@string/shortcut_report_short"
+        android:shortcutLongLabel="@string/shortcut_report_long">
+
+        <intent
+            android:action="com.silverguard.app.ACTION_SHORTCUT_REPORT"
+            android:targetPackage="com.silverguard.app"
+            android:targetClass="com.silverguard.app.ui.MainActivity" />
+
+    </shortcut>
+
+</shortcuts>

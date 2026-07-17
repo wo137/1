@@ -1,0 +1,53 @@
+[
+  {
+    "name": "nav_graph",
+    "navigationXmlIds": [],
+    "deepLinks": [
+      {
+        "schemes": [
+          "silverguard"
+        ],
+        "host": "chat",
+        "port": -1,
+        "path": "/",
+        "sourceFilePosition": {
+          "mSourceFile": {
+            "mDescription": "nav_graph.xml"
+          },
+          "mSourcePosition": {
+            "mStartLine": 20,
+            "mStartColumn": 8,
+            "mStartOffset": 802,
+            "mEndLine": 21,
+            "mEndColumn": 43,
+            "mEndOffset": 855
+          }
+        },
+        "isAutoVerify": false,
+        "action": "android.intent.action.VIEW"
+      },
+      {
+        "schemes": [
+          "silverguard"
+        ],
+        "port": -1,
+        "path": "/",
+        "sourceFilePosition": {
+          "mSourceFile": {
+            "mDescription": "nav_graph.xml"
+          },
+          "mSourcePosition": {
+            "mStartLine": 45,
+            "mStartColumn": 8,
+            "mStartOffset": 1715,
+            "mEndLine": 46,
+            "mEndColumn": 51,
+            "mEndOffset": 1776
+          }
+        },
+        "isAutoVerify": false,
+        "action": "android.intent.action.VIEW"
+      }
+    ]
+  }
+]

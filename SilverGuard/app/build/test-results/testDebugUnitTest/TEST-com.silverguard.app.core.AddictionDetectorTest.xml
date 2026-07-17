@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.silverguard.app.core.AddictionDetectorTest" tests="32" skipped="0" failures="0" errors="0" timestamp="2026-07-17T13:00:11.574Z" hostname="all-in-one-46-2jssz" time="0.014">
+  <properties/>
+  <testcase name="single session above threshold returns MILD" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.001"/>
+  <testcase name="MILD is more severe than NONE" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="SEVERE is more severe than MILD" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.001"/>
+  <testcase name="SEVERE is more severe than NONE" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="ordinal order SEVERE greater than MODERATE greater than MILD greater than NONE" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="detectFromUsageRecords with empty records and high total returns SEVERE" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.002"/>
+  <testcase name="daily total overrides other levels to SEVERE" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="detectFromUsageRecords returns empty list when no addiction" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.001"/>
+  <testcase name="SEVERE is more severe than MODERATE" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.001"/>
+  <testcase name="default daily total threshold is 240 minutes" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="custom daily app threshold works" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="daily app at threshold returns MODERATE" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.001"/>
+  <testcase name="detectFromUsageRecords with custom config" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="single session at threshold returns MILD" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="detectFromUsageRecords returns sorted by severity descending" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.003"/>
+  <testcase name="daily total above threshold returns SEVERE" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.001"/>
+  <testcase name="daily total at threshold returns SEVERE" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="custom daily total threshold works" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="single session below threshold returns NONE" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="detectFromUsageRecords detects single session threshold" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="MODERATE is more severe than MILD" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="NONE is not more severe than MILD" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="daily app below threshold returns NONE" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="all zeros returns NONE" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="default single session threshold is 45 minutes" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="default daily app threshold is 120 minutes" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="daily app above threshold returns MODERATE" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="daily app overrides single session to MODERATE" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="detectFromUsageRecords detects daily app threshold" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="custom single session threshold works" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="daily total below threshold returns NONE" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <testcase name="detectFromUsageRecords detects daily total threshold" classname="com.silverguard.app.core.AddictionDetectorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

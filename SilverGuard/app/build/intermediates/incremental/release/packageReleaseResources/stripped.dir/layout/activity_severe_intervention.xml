@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#CC000000">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="32dp"
+        android:layout_gravity="center">
+
+        <!-- Warning icon -->
+        <ImageView
+            android:id="@+id/ivWarningIcon"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:src="@android:drawable/ic_dialog_alert"
+            android:contentDescription="@string/intervention_severe_title"
+            app:tint="@color/status_danger" />
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/tvSevereTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/intervention_severe_title"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="@color/status_danger"
+            android:gravity="center" />
+
+        <!-- Warning message -->
+        <TextView
+            android:id="@+id/tvSevereMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:textSize="24sp"
+            android:textColor="@color/text_primary"
+            android:lineSpacingMultiplier="1.4"
+            android:gravity="center" />
+
+        <!-- Health tips header -->
+        <TextView
+            android:id="@+id/tvHealthTipsHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/intervention_severe_tips_header"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary"
+            android:lineSpacingMultiplier="1.3"
+            android:gravity="center" />
+
+        <!-- Suggestion 1: Rest eyes -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@android:drawable/ic_menu_view"
+                app:tint="@color/secondary"
+                android:contentDescription="@string/intervention_severe_tip_eyes" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="16dp"
+                android:text="@string/intervention_severe_tip_eyes"
+                android:textSize="22sp"
+                android:textColor="@color/text_primary"
+                android:lineSpacingMultiplier="1.3" />
+        </LinearLayout>
+
+        <!-- Suggestion 2: Get up and move -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@android:drawable/ic_menu_directions"
+                app:tint="@color/secondary"
+                android:contentDescription="@string/intervention_severe_tip_activity" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="16dp"
+                android:text="@string/intervention_severe_tip_activity"
+                android:textSize="22sp"
+                android:textColor="@color/text_primary"
+                android:lineSpacingMultiplier="1.3" />
+        </LinearLayout>
+
+        <!-- Suggestion 3: Listen to music -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@android:drawable/ic_menu_sort_by_size"
+                app:tint="@color/secondary"
+                android:contentDescription="@string/intervention_severe_tip_music" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="16dp"
+                android:text="@string/intervention_severe_tip_music"
+                android:textSize="22sp"
+                android:textColor="@color/text_primary"
+                android:lineSpacingMultiplier="1.3" />
+        </LinearLayout>
+
+        <!-- Chat with AI button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnChatAi"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="32dp"
+            android:text="@string/intervention_severe_chat"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:cornerRadius="16dp"
+            app:backgroundTint="@color/secondary" />
+
+        <!-- Dismiss button with countdown -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnUnderstand"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="12dp"
+            android:text="@string/intervention_severe_understand"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            app:cornerRadius="16dp"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            app:strokeColor="@color/outline"
+            android:textColor="@color/text_secondary"
+            android:enabled="false" />
+
+    </LinearLayout>
+</ScrollView>

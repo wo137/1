@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base application theme (Material 3) -->
+    <style name="Theme.SilverGuard" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_variant</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+
+        <!-- Tertiary -->
+        <item name="colorTertiary">@color/tertiary</item>
+        <item name="colorOnTertiary">@color/on_tertiary</item>
+
+        <!-- Background -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorOnBackground">@color/on_background</item>
+
+        <!-- Surface -->
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+
+        <!-- Outline -->
+        <item name="colorOutline">@color/outline</item>
+        <item name="colorOutlineVariant">@color/outline_variant</item>
+
+        <!-- Error -->
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/on_error</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/primary_variant</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+
+        <!-- Text defaults for elderly-friendly large text -->
+        <item name="android:textViewStyle">@style/SilverGuard.TextView</item>
+        <item name="android:buttonStyle">@style/SilverGuard.Button</item>
+        <item name="android:editTextStyle">@style/SilverGuard.EditText</item>
+        <item name="materialButtonStyle">@style/SilverGuard.Button</item>
+    </style>
+
+    <!-- ==================== Elderly-Friendly Text Styles ==================== -->
+
+    <!-- Body text: minimum 18sp -->
+    <style name="SilverGuard.TextView" parent="Widget.AppCompat.TextView">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:lineSpacingMultiplier">1.3</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+
+    <!-- Heading: minimum 24sp -->
+    <style name="SilverGuard.TextView.Heading" parent="SilverGuard.TextView">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Title: 28sp -->
+    <style name="SilverGuard.TextView.Title" parent="SilverGuard.TextView">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Large display: 32sp -->
+    <style name="SilverGuard.TextView.Display" parent="SilverGuard.TextView">
+        <item name="android:textSize">32sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Caption: 16sp (smallest allowed) -->
+    <style name="SilverGuard.TextView.Caption" parent="SilverGuard.TextView">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <!-- ==================== Elderly-Friendly Button Styles ==================== -->
+
+    <style name="SilverGuard.Button" parent="Widget.Material3.Button">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:minWidth">120dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+    <style name="SilverGuard.Button.Large" parent="SilverGuard.Button">
+        <item name="android:textSize">24sp</item>
+        <item name="android:minHeight">64dp</item>
+        <item name="android:minWidth">160dp</item>
+    </style>
+
+    <style name="SilverGuard.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:minWidth">120dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="strokeWidth">2dp</item>
+    </style>
+
+    <style name="SilverGuard.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textSize">20sp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <!-- ==================== Elderly-Friendly Input Styles ==================== -->
+
+    <style name="SilverGuard.EditText" parent="Widget.AppCompat.EditText">
+        <item name="android:textSize">20sp</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+    </style>
+
+    <!-- ==================== Card Style ==================== -->
+
+    <style name="SilverGuard.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardBackgroundColor">@color/card_background</item>
+        <item name="strokeColor">@color/card_stroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="contentPadding">16dp</item>
+    </style>
+
+    <!-- ==================== Bottom Navigation ==================== -->
+
+    <style name="SilverGuard.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="itemTextAppearanceActive">@style/SilverGuard.NavigationText.Active</item>
+        <item name="itemTextAppearanceInactive">@style/SilverGuard.NavigationText.Inactive</item>
+        <item name="itemIconSize">28dp</item>
+        <item name="itemMinHeight">64dp</item>
+    </style>
+
+    <style name="SilverGuard.NavigationText.Active" parent="TextAppearance.Material3.TitleSmall">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="SilverGuard.NavigationText.Inactive" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <!-- ==================== Section Header (24sp bold) ==================== -->
+
+    <style name="SilverGuard.TextView.SectionHeader" parent="SilverGuard.TextView">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/primary</item>
+    </style>
+
+    <!-- ==================== Elderly-Friendly SeekBar ==================== -->
+
+    <style name="SilverGuard.SeekBar" parent="Widget.AppCompat.SeekBar">
+        <item name="android:minHeight">40dp</item>
+        <item name="android:thumbTint">@color/primary</item>
+        <item name="android:progressTint">@color/primary</item>
+        <item name="android:progressBackgroundTint">@color/outline_variant</item>
+    </style>
+
+    <!-- ==================== Large Switch ==================== -->
+
+    <style name="SilverGuard.Switch" parent="Widget.Material3.CompoundButton.Switch">
+        <item name="android:minHeight">56dp</item>
+        <item name="android:minWidth">56dp</item>
+    </style>
+
+    <!-- ==================== Accent Value Text (22sp) ==================== -->
+
+    <style name="SilverGuard.TextView.Value" parent="SilverGuard.TextView">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/primary</item>
+    </style>
+
+    <!-- ==================== Settings Label (20sp) ==================== -->
+
+    <style name="SilverGuard.TextView.SettingLabel" parent="SilverGuard.TextView">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- ==================== Intervention Activity Theme ==================== -->
+
+    <style name="Theme.SilverGuard.Intervention" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Same colors as base theme -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_variant</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        <item name="colorTertiary">@color/tertiary</item>
+        <item name="colorOnTertiary">@color/on_tertiary</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorOnBackground">@color/on_background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="colorOutlineVariant">@color/outline_variant</item>
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/on_error</item>
+
+        <!-- Transparent window for overlay effect -->
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+
+        <!-- Status/navigation bar -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+
+        <!-- Text/button defaults -->
+        <item name="android:textViewStyle">@style/SilverGuard.TextView</item>
+        <item name="android:buttonStyle">@style/SilverGuard.Button</item>
+        <item name="materialButtonStyle">@style/SilverGuard.Button</item>
+    </style>
+
+</resources>

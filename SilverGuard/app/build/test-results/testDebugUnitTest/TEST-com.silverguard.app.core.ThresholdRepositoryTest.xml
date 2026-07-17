@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.silverguard.app.core.ThresholdRepositoryTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-07-17T13:00:11.601Z" hostname="all-in-one-46-2jssz" time="0.004">
+  <properties/>
+  <testcase name="ThresholdConfig copy works for partial updates" classname="com.silverguard.app.core.ThresholdRepositoryTest" time="0.0"/>
+  <testcase name="default single session is 45 minutes" classname="com.silverguard.app.core.ThresholdRepositoryTest" time="0.0"/>
+  <testcase name="default config constants match default constructor" classname="com.silverguard.app.core.ThresholdRepositoryTest" time="0.0"/>
+  <testcase name="custom daily total value is stored correctly" classname="com.silverguard.app.core.ThresholdRepositoryTest" time="0.0"/>
+  <testcase name="custom daily app value is stored correctly" classname="com.silverguard.app.core.ThresholdRepositoryTest" time="0.0"/>
+  <testcase name="all custom values stored correctly" classname="com.silverguard.app.core.ThresholdRepositoryTest" time="0.001"/>
+  <testcase name="default daily app is 120 minutes" classname="com.silverguard.app.core.ThresholdRepositoryTest" time="0.0"/>
+  <testcase name="ThresholdConfig companion object constants are stable" classname="com.silverguard.app.core.ThresholdRepositoryTest" time="0.0"/>
+  <testcase name="default daily total is 240 minutes" classname="com.silverguard.app.core.ThresholdRepositoryTest" time="0.0"/>
+  <testcase name="reset to defaults creates config equal to default" classname="com.silverguard.app.core.ThresholdRepositoryTest" time="0.0"/>
+  <testcase name="custom single session value is stored correctly" classname="com.silverguard.app.core.ThresholdRepositoryTest" time="0.0"/>
+  <testcase name="default config is data class and equals works" classname="com.silverguard.app.core.ThresholdRepositoryTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
