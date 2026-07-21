@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FFF8F0</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_stroke">#E0E0E0</color>
+    <color name="error">#C62828</color>
+    <color name="on_background">#1B1B1B</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_surface">#1B1B1B</color>
+    <color name="on_surface_variant">#424242</color>
+    <color name="on_tertiary">#FFFFFF</color>
+    <color name="outline">#757575</color>
+    <color name="outline_variant">#E0E0E0</color>
+    <color name="primary">#E65100</color>
+    <color name="primary_variant">#BF360C</color>
+    <color name="secondary">#00695C</color>
+    <color name="secondary_variant">#004D40</color>
+    <color name="status_danger">#C62828</color>
+    <color name="status_safe">#2E7D32</color>
+    <color name="status_warning">#F57F17</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#FFF3E0</color>
+    <color name="tertiary">#4E342E</color>
+    <color name="text_disabled">#9E9E9E</color>
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#424242</color>
+    <string name="addiction_dimension_daily_app">每日累计</string>
+    <string name="addiction_dimension_daily_total">每日总时长</string>
+    <string name="addiction_dimension_single">单次使用</string>
+    <string name="addiction_level_mild">轻度沉迷</string>
+    <string name="addiction_level_moderate">中度沉迷</string>
+    <string name="addiction_level_none">正常</string>
+    <string name="addiction_level_severe">重度沉迷</string>
+    <string name="app_icon_description">应用图标</string>
+    <string name="app_name">银龄守护</string>
+    <string name="battery_optimization_allow">允许</string>
+    <string name="battery_optimization_message">为了确保银龄守护能正常监控应用使用情况，请允许不受电池优化限制。这样后台监控服务才能稳定运行。</string>
+    <string name="battery_optimization_skip">以后再说</string>
+    <string name="battery_optimization_title">电池优化提示</string>
+    <string name="cancel">取消</string>
+    <string name="chat_ai_avatar">AI头像</string>
+    <string name="chat_auto_speak">语音播报</string>
+    <string name="chat_empty_message">请输入内容后再发送</string>
+    <string name="chat_hint">请输入您的问题…</string>
+    <string name="chat_intervention_banner">温馨提示</string>
+    <string name="chat_new_chat">新聊天</string>
+    <string name="chat_record_audio_permission">需要录音权限才能使用语音输入</string>
+    <string name="chat_send">发送</string>
+    <string name="chat_send_failed">发送失败，请重试</string>
+    <string name="chat_thinking">AI 正在思考…</string>
+    <string name="chat_title">AI 助手</string>
+    <string name="chat_tts_play">朗读消息</string>
+    <string name="chat_tts_playing">正在朗读</string>
+    <string name="chat_voice_error">语音识别出现问题</string>
+    <string name="chat_voice_input">语音输入</string>
+    <string name="chat_voice_listening">正在聆听…</string>
+    <string name="chat_voice_not_available">此设备不支持语音识别</string>
+    <string name="chat_voice_processing">正在识别…</string>
+    <string name="chat_welcome">您好！我是银龄守护AI助手，有什么可以帮您的吗？</string>
+    <string name="confirm">确认</string>
+    <string name="error_generic">操作失败，请重试</string>
+    <string name="floating_ball_permission_required">请允许银龄守护显示在其他应用上方，才能使用悬浮球功能</string>
+    <string name="intervention_action_activity">推荐活动</string>
+    <string name="intervention_action_stop">关闭应用</string>
+    <string name="intervention_delay">再玩一会儿</string>
+    <string name="intervention_delay_exhausted">今日延迟次数已用完</string>
+    <string name="intervention_delay_exhausted_strong">已经提醒3次了，真的该休息了</string>
+    <string name="intervention_delay_remaining">还可以延迟 %1$d 次</string>
+    <string name="intervention_mild_message">您已经使用 %1$s %2$d 分钟了，休息一下吧</string>
+    <string name="intervention_mild_ok">好的，休息一下</string>
+    <string name="intervention_mild_title">温馨提示</string>
+    <string name="intervention_moderate_message">您今天使用 %1$s 已超过 %2$d 分钟，建议放下手机活动一下</string>
+    <string name="intervention_moderate_title">使用时间提醒</string>
+    <string name="intervention_severe_chat">和AI聊聊</string>
+    <string name="intervention_severe_message">您今天使用手机已超过 %1$d 分钟，为了健康，请减少使用</string>
+    <string name="intervention_severe_message_hours">今天手机使用时间已超过 %1$d 小时</string>
+    <string name="intervention_severe_tip_activity">起身活动，伸伸懒腰</string>
+    <string name="intervention_severe_tip_eyes">休息眼睛，看看远处</string>
+    <string name="intervention_severe_tip_music">听听音乐，放松心情</string>
+    <string name="intervention_severe_tips_header">长时间看手机对眼睛和身体不好，建议您：</string>
+    <string name="intervention_severe_title">使用时间过长</string>
+    <string name="intervention_severe_understand">我知道了</string>
+    <string name="intervention_severe_understand_countdown">%1$d 秒后可以关闭</string>
+    <string name="loading">加载中…</string>
+    <string name="monitor_app_list">应用使用详情</string>
+    <string name="monitor_grant_permission">授予权限</string>
+    <string name="monitor_no_data">暂无使用数据</string>
+    <string name="monitor_permission_required">需要使用权限才能监控应用使用情况</string>
+    <string name="monitor_refresh">刷新</string>
+    <string name="monitor_service_channel">使用监控服务</string>
+    <string name="monitor_service_notification">正在监控应用使用情况</string>
+    <string name="monitor_status_danger">使用时间过长</string>
+    <string name="monitor_status_safe">正常使用</string>
+    <string name="monitor_status_warning">使用时间较长</string>
+    <string name="monitor_title">使用监控</string>
+    <string name="monitor_today_usage">今日使用时长</string>
+    <string name="monitor_worker_description">定时采集应用使用数据</string>
+    <string name="notification_action_open_chat">打开AI聊天</string>
+    <string name="notification_action_pause">暂停监控</string>
+    <string name="notification_channel_chat">AI聊天消息</string>
+    <string name="notification_channel_chat_desc">来自AI助手的消息通知</string>
+    <string name="notification_channel_intervention">使用提醒</string>
+    <string name="notification_channel_intervention_desc">当使用时间过长时发送高优先级提醒通知</string>
+    <string name="notification_channel_monitor">使用监控服务</string>
+    <string name="notification_channel_monitor_desc">持续监控应用使用情况的低优先级通知</string>
+    <string name="notification_intervention_text">您已经使用%1$s %2$d分钟了，休息一下吧</string>
+    <string name="notification_intervention_title">温馨提示</string>
+    <string name="notification_monitor_text">正在监控应用使用情况</string>
+    <string name="notification_monitor_title">银龄守护正在守护中</string>
+    <string name="ok">好的</string>
+    <string name="pairing_code_hint">请将此配对码告知子女，在其设备上输入即可完成配对</string>
+    <string name="pairing_code_label">配对码</string>
+    <string name="pairing_connected_children">已连接的子女</string>
+    <string name="pairing_last_sync">上次同步：%1$s</string>
+    <string name="pairing_no_children">暂无连接的子女</string>
+    <string name="pairing_refresh">刷新配对码</string>
+    <string name="pairing_remove">移除</string>
+    <string name="pairing_remove_confirm">确定要移除 %1$s 的连接吗？</string>
+    <string name="pairing_title">子女配对</string>
+    <string name="permission_granted">已授权</string>
+    <string name="permission_granted_detail">使用权限已开启，银龄守护可以正常监控您的应用使用情况。</string>
+    <string name="permission_guide_description">为了保护您的健康，银龄守护需要获取手机应用使用情况的权限，才能帮您记录和提醒使用时间。</string>
+    <string name="permission_guide_go_settings">去设置页面开启</string>
+    <string name="permission_guide_step1">第一步：打开设置页面</string>
+    <string name="permission_guide_step1_detail">点击下方按钮，系统会打开"使用权限"设置页面。在列表中找到"银龄守护"。</string>
+    <string name="permission_guide_step2">第二步：找到银龄守护</string>
+    <string name="permission_guide_step2_detail">在应用列表中向下滚动，找到"银龄守护"这个应用名称。</string>
+    <string name="permission_guide_step3">第三步：开启权限</string>
+    <string name="permission_guide_step3_detail">点击"银龄守护"，然后将开关打开，允许访问使用记录。</string>
+    <string name="permission_guide_title">开启使用权限</string>
+    <string name="save">保存</string>
+    <string name="settings_about">关于</string>
+    <string name="settings_ai_intervention">AI聊天干预</string>
+    <string name="settings_auto_voice_playback">自动语音播报</string>
+    <string name="settings_child_remote_config">子女远程配置</string>
+    <string name="settings_clear_data_confirm">确定要清除所有本地使用数据吗？此操作不可撤销。</string>
+    <string name="settings_clear_data_done">本地数据已清除</string>
+    <string name="settings_clear_local_data">清除本地数据</string>
+    <string name="settings_daily_app_label">每日应用时限</string>
+    <string name="settings_daily_limit">每日使用时限</string>
+    <string name="settings_daily_total_label">每日总使用时限</string>
+    <string name="settings_floating_ball">显示悬浮球</string>
+    <string name="settings_go_pairing">管理配对</string>
+    <string name="settings_minutes_format">%d 分钟</string>
+    <string name="settings_notification">通知提醒</string>
+    <string name="settings_pairing_code">配对码</string>
+    <string name="settings_reminder_interval">提醒间隔</string>
+    <string name="settings_reminder_tone">提醒铃声</string>
+    <string name="settings_reset_defaults">恢复默认设置</string>
+    <string name="settings_reset_defaults_confirm">确定要恢复默认设置吗？</string>
+    <string name="settings_section_ai_pref">AI偏好</string>
+    <string name="settings_section_data_privacy">数据与隐私</string>
+    <string name="settings_section_reminder">提醒策略</string>
+    <string name="settings_section_usage_rules">使用规则</string>
+    <string name="settings_single_session_label">单次使用时限</string>
+    <string name="settings_speech_rate">语速</string>
+    <string name="settings_speech_rate_normal">正常</string>
+    <string name="settings_speech_rate_slow">慢</string>
+    <string name="settings_title">设置</string>
+    <string name="settings_tone_soft">柔和</string>
+    <string name="settings_tone_standard">标准</string>
+    <string name="settings_tone_urgent">紧急</string>
+    <string name="settings_version">版本号</string>
+    <string name="settings_view_usage_report">查看使用报告</string>
+    <string name="settings_voice_assist">语音辅助</string>
+    <string name="settings_voice_reminder">语音提醒</string>
+    <string name="shortcut_chat_long">打开AI助手聊天</string>
+    <string name="shortcut_chat_short">AI聊天</string>
+    <string name="shortcut_report_long">查看今日使用报告</string>
+    <string name="shortcut_report_short">使用报告</string>
+    <string name="tab_chat">聊天</string>
+    <string name="tab_monitor">监控</string>
+    <string name="tab_settings">设置</string>
+    <string name="threshold_daily_app">每日应用时限（分钟）</string>
+    <string name="threshold_daily_total">每日总使用时限（分钟）</string>
+    <string name="threshold_reset">恢复默认设置</string>
+    <string name="threshold_reset_confirm">确定要恢复默认阈值设置吗？</string>
+    <string name="threshold_single_session">单次使用时限（分钟）</string>
+    <string name="usage_report_7day_trend">近7天趋势</string>
+    <string name="usage_report_above_avg">高于平均</string>
+    <string name="usage_report_app_count">使用应用数</string>
+    <string name="usage_report_below_avg">低于平均</string>
+    <string name="usage_report_day_format">%1$s  %2$s</string>
+    <string name="usage_report_equal_avg">等于平均</string>
+    <string name="usage_report_most_used">最常使用</string>
+    <string name="usage_report_no_data">暂无数据</string>
+    <string name="usage_report_share">分享给子女</string>
+    <string name="usage_report_title">使用报告</string>
+    <string name="usage_report_today">今日概览</string>
+    <string name="usage_report_top_apps">常用应用排行</string>
+    <string name="usage_report_total_screen_time">总屏幕时间</string>
+    <style name="SilverGuard.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="itemTextAppearanceActive">@style/SilverGuard.NavigationText.Active</item>
+        <item name="itemTextAppearanceInactive">@style/SilverGuard.NavigationText.Inactive</item>
+        <item name="itemIconSize">28dp</item>
+        <item name="itemMinHeight">64dp</item>
+    </style>
+    <style name="SilverGuard.Button" parent="Widget.Material3.Button">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:minWidth">120dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+    <style name="SilverGuard.Button.Large" parent="SilverGuard.Button">
+        <item name="android:textSize">24sp</item>
+        <item name="android:minHeight">64dp</item>
+        <item name="android:minWidth">160dp</item>
+    </style>
+    <style name="SilverGuard.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:minWidth">120dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="strokeWidth">2dp</item>
+    </style>
+    <style name="SilverGuard.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textSize">20sp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+    <style name="SilverGuard.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardBackgroundColor">@color/card_background</item>
+        <item name="strokeColor">@color/card_stroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="contentPadding">16dp</item>
+    </style>
+    <style name="SilverGuard.EditText" parent="Widget.AppCompat.EditText">
+        <item name="android:textSize">20sp</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+    </style>
+    <style name="SilverGuard.NavigationText.Active" parent="TextAppearance.Material3.TitleSmall">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="SilverGuard.NavigationText.Inactive" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">16sp</item>
+    </style>
+    <style name="SilverGuard.SeekBar" parent="Widget.AppCompat.SeekBar">
+        <item name="android:minHeight">40dp</item>
+        <item name="android:thumbTint">@color/primary</item>
+        <item name="android:progressTint">@color/primary</item>
+        <item name="android:progressBackgroundTint">@color/outline_variant</item>
+    </style>
+    <style name="SilverGuard.Switch" parent="Widget.Material3.CompoundButton.Switch">
+        <item name="android:minHeight">56dp</item>
+        <item name="android:minWidth">56dp</item>
+    </style>
+    <style name="SilverGuard.TextView" parent="Widget.AppCompat.TextView">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:lineSpacingMultiplier">1.3</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+    <style name="SilverGuard.TextView.Caption" parent="SilverGuard.TextView">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+    <style name="SilverGuard.TextView.Display" parent="SilverGuard.TextView">
+        <item name="android:textSize">32sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="SilverGuard.TextView.Heading" parent="SilverGuard.TextView">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="SilverGuard.TextView.SectionHeader" parent="SilverGuard.TextView">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/primary</item>
+    </style>
+    <style name="SilverGuard.TextView.SettingLabel" parent="SilverGuard.TextView">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="SilverGuard.TextView.Title" parent="SilverGuard.TextView">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="SilverGuard.TextView.Value" parent="SilverGuard.TextView">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/primary</item>
+    </style>
+    <style name="Theme.SilverGuard" parent="Theme.Material3.Light.NoActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+
+        
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_variant</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+
+        
+        <item name="colorTertiary">@color/tertiary</item>
+        <item name="colorOnTertiary">@color/on_tertiary</item>
+
+        
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorOnBackground">@color/on_background</item>
+
+        
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+
+        
+        <item name="colorOutline">@color/outline</item>
+        <item name="colorOutlineVariant">@color/outline_variant</item>
+
+        
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/on_error</item>
+
+        
+        <item name="android:statusBarColor">@color/primary_variant</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+
+        
+        <item name="android:textViewStyle">@style/SilverGuard.TextView</item>
+        <item name="android:buttonStyle">@style/SilverGuard.Button</item>
+        <item name="android:editTextStyle">@style/SilverGuard.EditText</item>
+        <item name="materialButtonStyle">@style/SilverGuard.Button</item>
+    </style>
+    <style name="Theme.SilverGuard.Intervention" parent="Theme.Material3.Light.NoActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_variant</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        <item name="colorTertiary">@color/tertiary</item>
+        <item name="colorOnTertiary">@color/on_tertiary</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorOnBackground">@color/on_background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="colorOutlineVariant">@color/outline_variant</item>
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/on_error</item>
+
+        
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+
+        
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+
+        
+        <item name="android:textViewStyle">@style/SilverGuard.TextView</item>
+        <item name="android:buttonStyle">@style/SilverGuard.Button</item>
+        <item name="materialButtonStyle">@style/SilverGuard.Button</item>
+    </style>
+</resources>

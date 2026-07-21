@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "com.silverguard.app-debug-59:/layout_item_top_app.xml.flat",
+        "source": "com.silverguard.app-main-61:/layout/item_top_app.xml"
+    },
+    {
+        "merged": "com.silverguard.app-debug-59:/layout_item_paired_child.xml.flat",
+        "source": "com.silverguard.app-main-61:/layout/item_paired_child.xml"
+    },
+    {
+        "merged": "com.silverguard.app-debug-59:/layout_fragment_monitor.xml.flat",
+        "source": "com.silverguard.app-main-61:/layout/fragment_monitor.xml"
+    },
+    {
+        "merged": "com.silverguard.app-debug-59:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.silverguard.app-main-61:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.silverguard.app-debug-59:/layout_item_app_usage.xml.flat",
+        "source": "com.silverguard.app-main-61:/layout/item_app_usage.xml"
+    },
+    {
+        "merged": "com.silverguard.app-debug-59:/layout_activity_severe_intervention.xml.flat",
+        "source": "com.silverguard.app-main-61:/layout/activity_severe_intervention.xml"
+    },
+    {
+        "merged": "com.silverguard.app-debug-59:/layout_fragment_usage_report.xml.flat",
+        "source": "com.silverguard.app-main-61:/layout/fragment_usage_report.xml"
+    },
+    {
+        "merged": "com.silverguard.app-debug-59:/layout_item_trend_day.xml.flat",
+        "source": "com.silverguard.app-main-61:/layout/item_trend_day.xml"
+    },
+    {
+        "merged": "com.silverguard.app-debug-59:/layout_item_chat_ai_message.xml.flat",
+        "source": "com.silverguard.app-main-61:/layout/item_chat_ai_message.xml"
+    },
+    {
+        "merged": "com.silverguard.app-debug-59:/layout_fragment_pairing.xml.flat",
+        "source": "com.silverguard.app-main-61:/layout/fragment_pairing.xml"
+    },
+    {
+        "merged": "com.silverguard.app-debug-59:/layout_activity_main.xml.flat",
+        "source": "com.silverguard.app-main-61:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.silverguard.app-debug-59:/xml_shortcuts.xml.flat",
+        "source": "com.silverguard.app-main-61:/xml/shortcuts.xml"
+    },
+    {
+        "merged": "com.silverguard.app-debug-59:/layout_fragment_settings.xml.flat",
+        "source": "com.silverguard.app-main-61:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.silverguard.app-debug-59:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.silverguard.app-main-61:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.silverguard.app-debug-59:/navigation_nav_graph.xml.flat",
+        "source": "com.silverguard.app-main-61:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.silverguard.app-debug-59:/layout_activity_mild_reminder.xml.flat",
+        "source": "com.silverguard.app-main-61:/layout/activity_mild_reminder.xml"
+    },
+    {
+        "merged": "com.silverguard.app-debug-59:/layout_fragment_permission_guide.xml.flat",
+        "source": "com.silverguard.app-main-61:/layout/fragment_permission_guide.xml"
+    },
+    {
+        "merged": "com.silverguard.app-debug-59:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.silverguard.app-main-61:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.silverguard.app-debug-59:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.silverguard.app-main-61:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.silverguard.app-debug-59:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.silverguard.app-main-61:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.silverguard.app-debug-59:/layout_item_chat_user_message.xml.flat",
+        "source": "com.silverguard.app-main-61:/layout/item_chat_user_message.xml"
+    },
+    {
+        "merged": "com.silverguard.app-debug-59:/layout_fragment_chat.xml.flat",
+        "source": "com.silverguard.app-main-61:/layout/fragment_chat.xml"
+    }
+]

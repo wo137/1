@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.silverguard.app.core.ActivityRecommenderTest" tests="25" skipped="0" failures="0" errors="0" timestamp="2026-07-17T13:00:13.404Z" hostname="all-in-one-46-2jssz" time="0.035">
+  <properties/>
+  <testcase name="afternoon recommendations are not empty" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.021"/>
+  <testcase name="morning recommendations are not empty" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.0"/>
+  <testcase name="morning recommendations contain morning activities" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.0"/>
+  <testcase name="night recommendations return correct count" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.0"/>
+  <testcase name="evening pool has 5 activities" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.001"/>
+  <testcase name="evening recommendations contain evening activities" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.0"/>
+  <testcase name="getTimePeriod returns valid period string" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.0"/>
+  <testcase name="morning recommendations have non-empty descriptions" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.0"/>
+  <testcase name="getTimePeriodDisplayName returns Chinese string" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.001"/>
+  <testcase name="unknown period defaults to afternoon" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.0"/>
+  <testcase name="night recommendations are not empty" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.0"/>
+  <testcase name="evening recommendations are not empty" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.001"/>
+  <testcase name="count exceeds pool size returns all available" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.0"/>
+  <testcase name="formatRecommendationsText produces non-empty string" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.006"/>
+  <testcase name="night recommendations contain night activities" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.0"/>
+  <testcase name="count 1 returns single recommendation" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.0"/>
+  <testcase name="afternoon recommendations return correct count" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.001"/>
+  <testcase name="night pool has 3 activities" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.0"/>
+  <testcase name="evening recommendations return correct count" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.0"/>
+  <testcase name="afternoon recommendations contain afternoon activities" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.0"/>
+  <testcase name="morning recommendations have non-empty icons" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.0"/>
+  <testcase name="morning pool has 5 activities" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.001"/>
+  <testcase name="afternoon pool has 5 activities" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.0"/>
+  <testcase name="morning recommendations return correct count" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.0"/>
+  <testcase name="formatRecommendationsText joins with Chinese comma" classname="com.silverguard.app.core.ActivityRecommenderTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

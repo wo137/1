@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_monitor">
+
+    <fragment
+        android:id="@+id/navigation_monitor"
+        android:name="com.silverguard.app.ui.monitor.MonitorFragment"
+        android:label="@string/tab_monitor" />
+
+    <fragment
+        android:id="@+id/navigation_permission_guide"
+        android:name="com.silverguard.app.ui.monitor.PermissionGuideFragment"
+        android:label="@string/permission_guide_title" />
+
+    <fragment
+        android:id="@+id/navigation_chat"
+        android:name="com.silverguard.app.ui.chat.ChatFragment"
+        android:label="@string/tab_chat">
+        <deepLink
+            app:uri="silverguard://chat" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_settings"
+        android:name="com.silverguard.app.ui.settings.SettingsFragment"
+        android:label="@string/tab_settings">
+        <action
+            android:id="@+id/action_settings_to_usage_report"
+            app:destination="@id/navigation_usage_report" />
+        <action
+            android:id="@+id/action_settings_to_pairing"
+            app:destination="@id/navigation_pairing" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_pairing"
+        android:name="com.silverguard.app.ui.settings.PairingFragment"
+        android:label="@string/pairing_title" />
+
+    <fragment
+        android:id="@+id/navigation_usage_report"
+        android:name="com.silverguard.app.ui.settings.UsageReportFragment"
+        android:label="@string/usage_report_title">
+        <deepLink
+            app:uri="silverguard://usage_report" />
+    </fragment>
+
+</navigation>

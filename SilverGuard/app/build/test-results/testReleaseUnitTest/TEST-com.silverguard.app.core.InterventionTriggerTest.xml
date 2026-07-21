@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.silverguard.app.core.InterventionTriggerTest" tests="20" skipped="0" failures="0" errors="0" timestamp="2026-07-17T13:00:13.467Z" hostname="all-in-one-46-2jssz" time="0.008">
+  <properties/>
+  <testcase name="DAILY_APP alert maps to MODERATE level" classname="com.silverguard.app.core.InterventionTriggerTest" time="0.0"/>
+  <testcase name="AddictionLevel SEVERE triggers severe intervention" classname="com.silverguard.app.core.InterventionTriggerTest" time="0.0"/>
+  <testcase name="delay grace period is 15 minutes after delay" classname="com.silverguard.app.core.InterventionTriggerTest" time="0.0"/>
+  <testcase name="cooldown constant is 30 minutes" classname="com.silverguard.app.core.InterventionTriggerTest" time="0.0"/>
+  <testcase name="AddictionLevel MILD triggers mild reminder" classname="com.silverguard.app.core.InterventionTriggerTest" time="0.001"/>
+  <testcase name="MODERATE maps to ModerateIntervention event structure" classname="com.silverguard.app.core.InterventionTriggerTest" time="0.0"/>
+  <testcase name="max delays per day is 3 - verifies delay logic bounds" classname="com.silverguard.app.core.InterventionTriggerTest" time="0.001"/>
+  <testcase name="AddictionLevel MODERATE triggers moderate intervention" classname="com.silverguard.app.core.InterventionTriggerTest" time="0.0"/>
+  <testcase name="remaining delays calculation" classname="com.silverguard.app.core.InterventionTriggerTest" time="0.0"/>
+  <testcase name="cooldown prevents repeat within 30 minutes" classname="com.silverguard.app.core.InterventionTriggerTest" time="0.0"/>
+  <testcase name="cooldown key format is package_level" classname="com.silverguard.app.core.InterventionTriggerTest" time="0.001"/>
+  <testcase name="MILD maps to MildReminder event structure" classname="com.silverguard.app.core.InterventionTriggerTest" time="0.0"/>
+  <testcase name="grace period constant is 15 minutes" classname="com.silverguard.app.core.InterventionTriggerTest" time="0.002"/>
+  <testcase name="cooldown allows repeat after 30 minutes" classname="com.silverguard.app.core.InterventionTriggerTest" time="0.0"/>
+  <testcase name="SINGLE_SESSION alert maps to MILD level" classname="com.silverguard.app.core.InterventionTriggerTest" time="0.0"/>
+  <testcase name="DAILY_TOTAL alert maps to SEVERE level" classname="com.silverguard.app.core.InterventionTriggerTest" time="0.0"/>
+  <testcase name="max delays per day is 3" classname="com.silverguard.app.core.InterventionTriggerTest" time="0.0"/>
+  <testcase name="AddictionLevel NONE means no intervention needed" classname="com.silverguard.app.core.InterventionTriggerTest" time="0.0"/>
+  <testcase name="NONE does not map to any event (should be null)" classname="com.silverguard.app.core.InterventionTriggerTest" time="0.0"/>
+  <testcase name="SEVERE maps to SevereIntervention event structure" classname="com.silverguard.app.core.InterventionTriggerTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
